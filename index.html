@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>echoTrace</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="style.css" />
+
+  <script defer src="libraries/p5.min.js"></script>
+  <script defer src="libraries/p5.sound.min.js"></script>
+
+
+
+</head>
+
+<body>
+  <!-- 按钮 -->
+
+
+  <section id="section1">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          有限与无限
+        </div>
+
+        <p>
+          请不要在悲伤和痛恨里获取向前的动力，悲伤、疼痛、恐惧与焦虑会有尽头，而你的存在却是无限的。
+        </p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">1/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-1" class="sketch-container"></div>
+  </section>
+  <section id="section2">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          语言霸权
+        </div>
+        <p>
+          当人与人的关系开始从社会关系向经济关系转变，权力的中心也在悄然转变，各个领域的核心力量正逐渐汇聚于权力架构之中。 </p>
+        <P>权力的存在，使话语权成为了掌权一方的特权和他们施展影响力的工具。</P>
+        <P>与此同时，真相也将会被扭曲，而权力的弓箭指向哪里，将士们表达的内容就要指向哪里，权力变成了真相，真相便不再是真相。</P>
+
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">2/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-2" class="sketch-container"></div>
+  </section>
+  <section id="section3">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          第一环
+        </div>
+        <p>如果“误解”是世界上最难以摆脱的滤镜，那么“解释”就是流淌到地下管道浑浊的水。
+        </p>
+        <p>假设误解在推理的第一步就没有被消除，那么最终结论也将全都是错的。
+        </p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">3/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-3" class="sketch-container"></div>
+  </section>
+  <section id="section4">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          第二环
+        </div>
+        <p>每个人都有自己的故事，每个人都乐衷于把自己的故事讲得微妙微翘、动人心魂、得到认同。
+        </p>
+        <p>为了让他人与他同乘一艘船，他就往死水里丢石子，他要人们非事实地饰演被石子溅起的水花，即便他也知道那是假的，那是谭死水。
+        </p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">4/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-4" class="sketch-container"></div>
+  </section>
+  <section id="section5">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          第三环
+        </div>
+        <p>语言之所以能够成为一种权力，是因为被书写者是沉默的不需要与之商量而完全取决于书写者的意志。
+        </p>
+        <p>可如果虚构的东西完全不需要被管控，那么就等同于让虚构的语言肆意重构客观定义，颠倒正义的词条。
+        </p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">5/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-5" class="sketch-container"></div>
+  </section>
+  <section id="section6">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          第四环
+        </div>
+        <p>
+          任何单一片面的主义、主张都应备受质疑，如实证主义——强调经验观察和科学方法的哲学思潮，主张知识必须建立在可验证的经验事实基础上，拒绝形而上学和超验的思辨。
+        </p>
+        <p>
+          可经验的虚幻如同水上的浮躁，看不见、也拒绝看见浮躁之下暗潮涌动的泉水，更不了解泉眼在何方，这对于主张以单一评判万物的人来说，无异于切断所有可能看见不同答案的道路。
+        </p>
+        <p>也许他只能走那么一条路，但你不能真的只走一条路，走到黑。
+        </p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">6/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-6" class="sketch-container">
+      <iframe src="https://shaderpark.com/embed/-OWQT-jDBwsZC2Yqb8jv" frameborder="0" class="iframe-plus"></iframe>
+    </div>
+    </div>
+  </section>
+  </section>
+  <section id="section7">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          第五环
+        </div>
+        <p>过去的你和从前的你有什么不同，你放弃了什么才变成现在的你；过去拥有的，和现在所拥有的在存在本质上的数量区别，到底有多少？
+        </p>
+        <p>答案是，你会一边失去一边拥有，不断失去又重新获得并在一定时间和空间内保持相对稳定的状态。
+        </p>
+        <p>
+          这些“存在”，穿透你，经过你，从你的生命之河流淌过去；所有经由你的，也许为了让你回头看看过去的自己，以便让你更清楚现在的自己，听见你内心的声音，看见你内心的渴望，而不断接近理想中真正的自己而前进。
+        </p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">7/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-7" class="sketch-container"></div>
+  </section>
+  <section id="section8">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          第六环
+        </div>
+        <p>我没法感受到人们平常的喜悦，因为我的喜悦与常人大不相同。
+        </p>
+        <p> 我也无法理解常人的痛苦，因为我的痛苦看起来像个笑话。
+        </p>
+        <p> 我会对树叶感到悲伤，会看着人群就想要哭泣，我会因为大家都落泪而变得开心，也会因为发现某个社会问题的喜悦至极……
+        </p>
+        <p> 我不会因为现实的挑战而气馁，也不会因为个人的困境而自怜。即使遇到挫折，我也不会放弃希望的火种。我拒绝让冷漠的言语侵蚀我的内心世界。
+        </p>
+        <p>我不太正常，我太不正常了。但我又觉得，我爱死我的不正常了，正是因为“不正常着”，我才感觉我“活着”；而恰好，感觉到活着才是活着真正的感觉。
+        </p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">8/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-8" class="sketch-container">
+      <iframe src="https://shaderpark.com/embed/-OWVUG8TEYadmhjyZo4H" frameborder="0" class="iframe-plus"></iframe>
+    </div>
+  </section>
+  <section id="section9">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          第七环
+        </div>
+        <p>
+          有些人从我耳边经过，总是温柔地给予脱离现实且“浪漫”的鼓励；这些“温柔”背离了理性主义，它赞颂情感丰富的“天才”形象、塑造了现代人对“天才”“激情”的崇拜。
+        </p>
+        <p>
+          似乎他们根本不明白，一个年轻人最需要的并不是浪漫的鼓励和伪善的夸耀，他需要的是在你这里找到能够看到他自己的机会。他需要通过你，看到他自己，这是他最需要的东西。
+        </p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">9/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-9" class="sketch-container"></div>
+  </section>
+  <section id="section10">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          第八环
+        </div>
+        <p>
+          你的目光尖锐、锋利地穿透了噪音的缝隙，看到了掩藏在迷雾深处的裂痕；你终于开始学会以自己为参照，摸索着找到自己。
+        </p>
+        <p>
+          尽管这一切已经来不及犹豫，你也已经在必须成为自己的道路上无法回头，因为你无法将自己塑造成为任何别人的样子了，所以就欣然接受吧，痛苦的小丑和破碎的小孩。
+        </p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">10/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-10" class="sketch-container">
+      <iframe src="https://shaderpark.com/embed/-OWW10saeJjhO8DnVkVj" frameborder="0" class="iframe-plus"></iframe>
+    </div>
+  </section>
+  <section id="section11">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          永生
+        </div>
+        <p>你会不断丈量自己的尺度，寻找自己存在的痕迹，直到真正找到你自己。
+        </p>
+        <p>这会是一个十分漫长的旅程，也许一直走到死亡，也许就此永生。</p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">11/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-11" class="sketch-container">
+      <iframe src="https://shaderpark.com/embed/-OWT5HWmBhWk4HS8Kg1_" frameborder="0" class="iframe-plus"></iframe>
+    </div>
+  </section>
+  <section id="section12">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          你要为什么而活
+        </div>
+        <p>这是我是时长在思考的问题：我是要为了我想做的事而活，还是为了自己的感受而活，又或者～为了自己想要的生活而活。
+          或许每个人都会面临这样的课题。
+        </p>
+        <p>
+          拥有敏锐感受力的人，精于将内在感受作为判断是非的准绳。他们的存在，与他们的感受紧密相连；而那些重视经验和实证的实践者，则依赖于物质世界对他们的影响和滋养，他们的存在与物质同在。至于那些灵性丰富、智慧深邃之人，他们凭借感知力、直觉、原则和洞察力构建起自己的体系，以爱与智慧为生活指南，他们自成系统。
+        </p>
+        <p>
+          每个人都在在打自己的人生副本，每个人谱写着世界上独一无二的乐章，每个人属于一个开放的世界，而客观的世界，是无数个开放世界的集合。
+        </p>
+        <p>多好。
+        </p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">12/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-12" class="sketch-container"></div>
+  </section>
+  <section id="section13">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          证明
+        </div>
+        <p>是我将生命制成切片，再用显微镜观察，写出来一堆近似虚幻的烟雾，蛊惑证明者和观察者的眼。
+        </p>
+        <p>是我为了得到他人口中的许诺，还是还是一场幻想的、华丽的表演、为了向世界宣告：我要如此了，大家，我终于要如此了！？
+        </p>
+        <p>是我背负“命运掌握在谁手中”的灵魂审问，向自己与注视者发布的宣战书。
+        </p>
+        <p>是我再也不用证明我需要证明，我是我。
+        </p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">13/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-13" class="sketch-container">
+      <iframe src="https://shaderpark.com/embed/-OWUjm0AiJQ3S3uzMDME" frameborder="0" class="iframe-plus"></iframe>
+    </div>
+  </section>
+  <section id="section14">
+    <div class="section-body">
+      <div class="text-content">
+        <div class="text-title">
+          关于
+        </div>
+        <p>
+          文本创作来源于@麦子：<a href="https://mp.weixin.qq.com/s/XvwQIeelF6PPLabibBXwPg" target="_blank"
+            class="link">随笔｜表达是我消灭情绪和思考在世界上留下的痕迹</a>，已获得授权。
+        </p>
+        <p>其余部分由@libregd 创作，这部分遵循<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank"
+            class="link">CC BY-NC-SA 4.0</a>协议</p>
+        </p>
+        <p>项目存放于<a href="https://github.com/libregd/echotrace" class="link">github</a> </p>
+      </div>
+      <div class="section-nav">
+        <ul class="nav-buttons">
+          <li class="nav-item prev">
+            <button onclick="prevSection()" aria-label="上一节">Prev</button>
+          </li>
+          <p class="page-num">14/14</p>
+          <li class="nav-item next">
+            <button onclick="nextSection()" aria-label="下一节">Next </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div id="sketch-container-14" class="sketch-container">
+      <img src="./images/libregd.png" alt="头像" />
+
+    </div>
+
+
+  </section>
+  <!-- 所有的sketch -->
+  <script defer src="./sketches/sketch-1.js"></script>
+  <script defer src="./sketches/sketch-2.js"></script>
+  <script defer src="./sketches/sketch-3.js"></script>
+  <script defer src="./sketches/sketch-4.js"></script>
+  <script defer src="./sketches/sketch-5.js"></script>
+
+  <script defer src="./sketches/sketch-7.js"></script>
+
+  <script defer src="./sketches/sketch-9.js"></script>
+
+
+  <script defer src="./sketches/sketch-12.js"></script>
+
+
+  <!-- 切换 -->
+  <script src="sectionSwitcher.js"></script>
+
+</body>
+
+</html>
