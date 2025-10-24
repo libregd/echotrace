@@ -1,3 +1,4 @@
+![](./images/banner.png)
 # Background
 - The text part was created by @麦子 [随笔｜表达是我消灭情绪和思考在世界上留下的痕迹](https://mp.weixin.qq.com/s/XvwQIeelF6PPLabibBXwPg), has been licensed.
 - The rest is created by libregd that license under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) to share.
